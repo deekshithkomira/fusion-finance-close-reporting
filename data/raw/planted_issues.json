@@ -1,0 +1,82 @@
+[
+  {
+    "id": "CASH_TRANSPOSITION",
+    "area": "Cash Management",
+    "what": "Receipt keyed at a different amount than the bank deposit (digits transposed)",
+    "receipt_number": "R401010",
+    "keyed_amount": "10702.42",
+    "bank_amount": "10720.42",
+    "difference": "18.00"
+  },
+  {
+    "id": "AR_UNAPPLIED_RECEIPT",
+    "area": "Receivables",
+    "what": "Customer cash received but not applied to any invoice",
+    "receipt_number": "R401088",
+    "amount": "3429.03"
+  },
+  {
+    "id": "AR_UNAPPLIED_RECEIPT",
+    "area": "Receivables",
+    "what": "Customer cash received but not applied to any invoice",
+    "receipt_number": "R401089",
+    "amount": "5810.19"
+  },
+  {
+    "id": "AP_PAYMENT_TO_INACTIVE_SUPPLIER",
+    "area": "Payables",
+    "what": "Invoice entered and paid for a supplier end-dated 2026-03-31",
+    "invoice_num": "H66485",
+    "vendor_id": 500040,
+    "amount": "18750.00"
+  },
+  {
+    "id": "AP_DUPLICATE_INVOICE",
+    "area": "Payables",
+    "what": "Same supplier invoice number and amount entered twice, both paid",
+    "invoice_num": "B39016",
+    "vendor_id": 500003,
+    "invoice_ids": [
+      100541,
+      101202
+    ],
+    "amount": "2760.10"
+  },
+  {
+    "id": "AP_DUPLICATE_INVOICE",
+    "area": "Payables",
+    "what": "Same supplier invoice number and amount entered twice, both paid",
+    "invoice_num": "K88049",
+    "vendor_id": 500006,
+    "invoice_ids": [
+      100403,
+      101203
+    ],
+    "amount": "2050.38"
+  },
+  {
+    "id": "AP_NOT_TRANSFERRED_TO_GL",
+    "area": "Payables / General Ledger",
+    "what": "Invoices validated in Payables but not accounted, so the AP subledger is higher than GL 2000",
+    "invoice_ids": [
+      101204,
+      101205,
+      101206
+    ],
+    "amount": "18435.70"
+  },
+  {
+    "id": "CASH_UNRECORDED_BANK_FEE",
+    "area": "Cash Management",
+    "what": "June bank service charge on the statement but not booked in GL",
+    "reference": "FEE-Jun-26",
+    "amount": "338.22"
+  },
+  {
+    "id": "GL_UNPOSTED_JOURNAL",
+    "area": "General Ledger",
+    "what": "Period-end accrual journal saved but not posted, so it is missing from the trial balance",
+    "journal_name": "Jun-26 facilities accrual",
+    "amount": "45000.00"
+  }
+]
