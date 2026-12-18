@@ -92,7 +92,7 @@ The pipeline is one command with a date, so any scheduler can run it. For exampl
 0 6 1-7 * 1-5  cd /path/to/fusion-finance-close-reporting && .venv/bin/python run_pipeline.py --as-of $(date -v-1d +\%Y-\%m-\%d)
 ```
 
-The companion project [finance-pipeline-spark-airflow](../finance-pipeline-spark-airflow) takes the same close
+The companion project [finance-pipeline-spark-airflow](https://github.com/deekshithkomira/finance-pipeline-spark-airflow) takes the same close
 logic end to end: an operational database, incremental PySpark extracts into a data lake, a star-schema warehouse,
 Apache Airflow scheduling and Datadog monitoring, at over a million GL lines.
 
